@@ -12,6 +12,11 @@ Author: Justin Jacobs (composition, models), Clint Bellanger (models)
 License: CC-BY-SA 3.0
 Source: (see tilesets/grassland, characters/wyvern)
 
+File: art_src_hd/backgrounds/obelisk.blend
+Author: Justin Jacobs (composition, models), Clint Bellanger (models)
+License: CC-BY-SA 3.0
+Source: (see tilesets/cave, characters/return_obelisk)
+
 ########################
 ### Characters
 ########################
@@ -144,7 +149,7 @@ Source: https://opengameart.org/content/spellbook-template
 
 File: art_src_hd/menus/inventory_slot_overlays/*
 Author: Clint Bellanger, Blarumyrran, crowline, Justin Nichol
-License: CC0
+License: CC-BY-SA 3.0
 Source: https://opengameart.org/content/armor-icons-by-equipment-slot
 Source (CC-BY 3.0): https://opengameart.org/content/ring-set-precious-metals
 Source (CC-BY 3.0): https://opengameart.org/content/gems
@@ -405,7 +410,7 @@ Author: Justin Jacobs
 License: CC0
 
 File: mods/hd-flare-game/images/icons/icons.png
-Author: Clint Bellanger (models), Justin Nichol (2D painting), Blarumyrran (2D painting), crowline (cloth set), Justin Jacobs (alt potions, pendants, gold coins)
+Author: Clint Bellanger (models), Justin Nichol (2D painting), Blarumyrran (2D painting), crowline (cloth set), Justin Jacobs (alt potions, pendants, gold coins, kite shield)
 License: CC-BY-SA 3.0
 Source (CC0): https://opengameart.org/content/flare-weapon-icons-2
 Source (CC-BY 3.0): https://opengameart.org/content/ring-set-precious-metals
